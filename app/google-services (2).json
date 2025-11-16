@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570146519773",
+    "project_id": "flyair-8c690",
+    "storage_bucket": "flyair-8c690.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570146519773:android:b0adf0d808228c6d7d7934",
+        "android_client_info": {
+          "package_name": "com.example.flyair"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbBromCKhIs1qZjnCdN6vNiTk2jciDjmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
